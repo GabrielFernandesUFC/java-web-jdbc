@@ -16,6 +16,7 @@ public class TestConnection {
 		
 		Contato contato = new Contato();
 		
+		System.out.println("Gravando...");
 		contato.setNome("Ada Lovelace");
 		contato.setEmail("adalovalace@gmail.com");
 		contato.setEndereco("Inglaterra");
@@ -24,9 +25,10 @@ public class TestConnection {
 		ContatoDao dao = new ContatoDao();
 		
 		dao.adiciona(contato);
-		System.out.println("Gravando...");
 		
+		System.out.println("Fechando conexão...");
 		connection.close();
+		System.out.println("Conexão fechada");
 	}
 
 }
